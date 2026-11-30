@@ -19,7 +19,7 @@ Input `(batch, 12, 256)` → Conv1d(12→32, k7) → ReLU → MaxPool → Conv1d
 ```powershell
 cd afp-cnn-regularized
 python -m pip install -r requirements.txt
-python train.py --data-dir "C:\Users\Kevin\Desktop\AFP-Proj\Datasets\data\afps" --output-dir "C:\Users\Kevin\Desktop\AFP-Proj\Results\regularized" --epochs 75 --dropout 0.3 --patience 12 --class-weighting sqrt-inverse --batch-size 64
+python train.py --data-dir "$env:USERPROFILE\OneDrive - Florida State University\AFP-Proj\Datasets\data\afps" --output-dir "$env:USERPROFILE\OneDrive - Florida State University\AFP-Proj\Results\regularized" --epochs 75 --dropout 0.3 --patience 12 --class-weighting sqrt-inverse --batch-size 64
 ```
 
 For an isolated dropout experiment, use `--class-weighting none` and a different output directory. To compare class weights alone, use `--dropout 0`.
